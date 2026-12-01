@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+/sc.mp4
+/sc_gameplay.mp4
+/sc_gameplay-*.webm
+/mpv-shot*.png
+/notes.txt
